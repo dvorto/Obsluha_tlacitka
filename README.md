@@ -2,7 +2,7 @@
 
 ## Zadání
 
-* Při uvolnění tlačítko se přepíná svit LED. 
+* Při uvolnění tlačítka se přepíná svit LED. 
     * Tlačítko tedy reaguje na hranu.
 
 
@@ -17,11 +17,11 @@
 
 ## Zhodnocení
 
-Na tomto projektu jsem se naučil základy pracování s inputy a outputy STM8 a daughterboard desky.
+Na tomto projektu jsem se naučil základy pracování s inputy a outputy STM8.
 
 Nejtěžší na celém projektu, bylo propojit počítač s GitHubem a následně ho clonovat do repositáře.
 
 Zvládl jsem všechno bez použití vyšší moci a ohodnotil bych se velice kladně.
 
-Teď už, ale mohu s jistotou říci, že vím jak fungují inputy a outputy, dokážu clonovat projekty na mém osobním pc do GitHubu a více mě to baví.
+Teď už, ale mohu s jistotou říci, že vím jak fungují inputy a outputy, dokážu clonovat projekty na mém osobním pc do GitHubu a více mě to baví a těším se na další projekty.
 
