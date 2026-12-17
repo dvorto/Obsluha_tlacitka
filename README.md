@@ -1,11 +1,9 @@
 # Obsluha_tlacitka
 
-## Účel/Zadání/Funkce
+## Zadání
 
-* parní mlátička s elektronickým vstřikováním
-    * pára
-    * píst
-    * mikroprocesor
+* Při uvolnění tlačítko se přepíná svit LED. 
+    * Tlačítko tedy reaguje na hranu.
 
 
 ## Schéma zapojení
@@ -14,20 +12,16 @@
 
 ## Popis funkce
 
-1. ono se to
-2. samo se to
+1. Stisk tlačítka přepíná svit LED.
 
-## ToDo
-
-* ještě chybí tamto
 
 ## Zhodnocení
 
-Na tomto projektu jsem se naučíl jedno a druhé a došlo mi jak funguje třetí.
-Zlepšil jsem se v tamtom.
+Na tomto projektu jsem se naučil základy pracování s inputy a outputy STM8 a daughterboard desky.
 
-Svou práci bych ohodnotil chvalitebně, protože jsem nepracoval úplně samostatně,
-ale vše jsem implementoval a prozkoumal.
+Nejtěžší na celém projektu, bylo propojit počítač s GitHubem a následně ho clonovat do repositáře.
 
-Svou práci bych ohodnotil výborně. Nepracoval jsem sice samostatně,
-ale nakonec jsem hotový projekt smazal a vytvořil ho celý znovu sám.
+Zvládl jsem všechno bez použití vyšší moci a ohodnotil bych se velice kladně.
+
+Teď už, ale mohu s jistotou říci, že vím jak fungují inputy a outputy, dokážu clonovat projekty na mém osobním pc do GitHubu a více mě to baví.
+
