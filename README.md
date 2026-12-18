@@ -30,3 +30,4 @@ Zvládl jsem všechno bez použití vyšší moci a ohodnotil bych se velice kla
 
 Teď už, ale mohu s jistotou říci, že vím jak fungují inputy a outputy, dokážu clonovat projekty na mém osobním pc do GitHubu a více mě to baví a těším se na další projekty.
 
+Doporučená známka: 1*
